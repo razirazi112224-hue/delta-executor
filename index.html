@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Delta Executor APK | Download Guide for Roblox – Features & Safety</title>
+  <meta name="description" content="Complete guide to Delta Executor APK for Roblox – features, installation, performance tips, and important safety considerations for Android users.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --delta-dark: #0A0F1D;
+      --delta-accent: #3B82F6;
+      --delta-glow: #06B6D4;
+      --delta-red: #EF4444;
+      --delta-white: #FFFFFF;
+      --delta-gray-100: #F1F5F9;
+      --delta-gray-200: #E2E8F0;
+      --delta-gray-700: #334155;
+      --shadow-sm: 0 16px 28px -12px rgba(0,0,0,0.08);
+      --shadow-hover: 0 30px 45px -18px rgba(0,0,0,0.15);
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--delta-gray-100);
+      color: var(--delta-dark);
+      line-height: 1.55;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 5.2vw, 4rem);
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 3.8vw, 2.8rem);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* header */
+    .site-header {
+      background: var(--delta-dark);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 2px solid var(--delta-accent);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 0.9rem 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      border: none;
+    }
+    .logo-icon {
+      background: linear-gradient(135deg, var(--delta-accent), var(--delta-glow));
+      width: 48px;
+      height: 48px;
+      border-radius: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: white;
+    }
+    .logo-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: white;
+    }
+    .logo-text span {
+      color: var(--delta-accent);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: 0.2s;
+      border-bottom: 1px solid transparent;
+    }
+    .nav-links a:hover {
+      color: var(--delta-accent);
+      border-bottom-color: var(--delta-accent);
+    }
+
+    /* hero */
+    .hero {
+      background: linear-gradient(112deg, var(--delta-dark) 0%, #131C2C 100%);
+      color: white;
+      padding: 5rem 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero:after {
+      content: '';
+      position: absolute;
+      bottom: -15%;
+      right: -5%;
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle, rgba(59,130,246,0.2), transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(59,130,246,0.2);
+      backdrop-filter: blur(4px);
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(59,130,246,0.4);
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--delta-accent);
+    }
+    .hero-desc {
+      font-size: 1.2rem;
+      max-width: 620px;
+      opacity: 0.9;
+      margin: 1.3rem 0 2rem;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.15);
+    }
+    .stat .stat-value {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--delta-accent);
+    }
+    .btn-primary, .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      font-weight: 700;
+      transition: 0.25s;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--delta-accent);
+      color: white;
+      box-shadow: 0 8px 20px rgba(59,130,246,0.3);
+    }
+    .btn-primary:hover {
+      background: var(--delta-glow);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.5);
+      color: white;
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: white;
+    }
+
+    /* sections */
+    .section {
+      padding: 5rem 0;
+    }
+    .section-white {
+      background: var(--delta-white);
+    }
+    .section-light {
+      background: var(--delta-gray-100);
+    }
+    .eyebrow {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--delta-accent);
+      font-weight: 800;
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+    .lead-text {
+      font-size: 1.2rem;
+      color: var(--delta-gray-700);
+      margin: 1rem 0 1.2rem;
+    }
+    .inline-link {
+      font-weight: 700;
+      color: var(--delta-accent);
+      border-bottom: 2px solid var(--delta-glow);
+      transition: 0.2s;
+    }
+    .inline-link:hover {
+      color: var(--delta-dark);
+      border-bottom-color: var(--delta-dark);
+    }
+
+    /* card grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .feature-card {
+      background: white;
+      border-radius: 28px;
+      padding: 2rem 1.8rem;
+      transition: 0.3s;
+      border: 1px solid var(--delta-gray-200);
+      box-shadow: var(--shadow-sm);
+    }
+    .feature-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--delta-accent);
+      box-shadow: var(--shadow-hover);
+    }
+    .card-icon {
+      font-size: 2rem;
+      color: var(--delta-accent);
+      margin-bottom: 1rem;
+    }
+
+    /* table */
+    .table-wrapper {
+      overflow-x: auto;
+      border-radius: 24px;
+      background: white;
+      box-shadow: var(--shadow-sm);
+      margin: 2rem 0;
+    }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .info-table th {
+      background: var(--delta-dark);
+      color: white;
+      padding: 1rem 1.5rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      text-align: left;
+    }
+    .info-table td {
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid var(--delta-gray-200);
+      color: var(--delta-dark);
+      font-weight: 500;
+    }
+    .info-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* steps list */
+    .steps-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    .step-item {
+      background: white;
+      border-radius: 60px;
+      padding: 0.8rem 1rem;
+      text-align: center;
+      font-weight: 600;
+      border: 1px solid var(--delta-gray-200);
+    }
+
+    /* cta */
+    .cta-delta {
+      background: linear-gradient(105deg, var(--delta-dark) 0%, #1A2538 100%);
+      text-align: center;
+      padding: 4rem 2rem;
+      color: white;
+    }
+    .cta-delta h2 {
+      color: white;
+    }
+    .cta-delta .btn-primary {
+      margin-top: 1.2rem;
+    }
+
+    /* footer */
+    footer {
+      background: #0B1120;
+      color: #94A3B8;
+      padding: 3rem 2rem 1.5rem;
+      border-top: 2px solid var(--delta-accent);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2rem;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    @media (max-width: 780px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .footer-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.5rem;
+      color: white;
+      margin-bottom: 0.8rem;
+    }
+    .footer-col h4 {
+      color: white;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+    }
+    .footer-col a {
+      color: #94A3B8;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 0.5rem;
+      transition: 0.2s;
+      border: none;
+    }
+    .footer-col a:hover {
+      color: var(--delta-accent);
+    }
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .social-links a {
+      background: rgba(255,255,255,0.08);
+      width: 38px;
+      height: 38px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 40px;
+      transition: 0.2s;
+      color: white;
+    }
+    .social-links a:hover {
+      background: var(--delta-accent);
+      transform: translateY(-2px);
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.8rem;
+    }
+    @media (max-width: 700px) {
+      .header-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+      .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon"><i class="fab fa-android"></i></div>
+      <div class="logo-text">Delta<span>Exec</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#installation">Installation</a></li>
+      <li><a href="#safety">Safety</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge"><i class="fab fa-android"></i> ROBLOX SCRIPT EXECUTOR FOR ANDROID</div>
+      <h1>Delta Executor APK Download Guide <em>for Roblox Users</em></h1>
+      <p class="hero-desc">Fast script execution, lightweight design, regular updates – the complete guide to Delta Executor for Android. Learn features, installation steps, and safety tips.</p>
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <a href="#installation" class="btn-primary"><i class="fas fa-download"></i> Installation Guide</a>
+        <a href="https://delta-executors.com.mx/" target="_blank" rel="noopener" class="btn-outline"><i class="fab fa-android"></i> delta executor</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-value">Fast execution</div><div>Optimized for Android</div></div>
+        <div class="stat"><div class="stat-value">Lua scripts</div><div>Roblox compatible</div></div>
+        <div class="stat"><div class="stat-value">Regular updates</div><div>Stable performance</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO + FIRST LINK (anchor "delta executor" in the middle) -->
+  <section class="section section-white" id="overview">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-info-circle"></i> WHAT IS DELTA EXECUTOR</span>
+      <h2>Understanding <em>delta executor</em> for Roblox Android</h2>
+      <p class="lead-text">Delta Executor is a lightweight script execution tool for Android devices that allows Roblox players to run Lua scripts, enabling gameplay modifications and automation features. <strong>Learn more:</strong> <a href="https://delta-executors.com.mx/" target="_blank" rel="noopener" class="inline-link">delta executor</a> – designed for smooth performance and user-friendly experience.</p>
+      <p>The app features a clean interface, fast script loading, and regular updates to maintain compatibility with Roblox patches. It has become a popular choice among mobile gamers who want advanced customization options.</p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section section-light" id="features">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-star"></i> MAIN FEATURES</span>
+      <h2>What makes Delta Executor stand out</h2>
+      <div class="card-grid">
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-bolt"></i></div><h3>Fast Script Execution</h3><p>Optimized for speed – scripts load quickly even on mid-range Android devices.</p></div>
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-mobile-alt"></i></div><h3>Lightweight Design</h3><p>Consumes fewer device resources, reducing lag and improving gameplay performance.</p></div>
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-sync-alt"></i></div><h3>Frequent Updates</h3><p>Regular updates to maintain compatibility with the latest Roblox versions.</p></div>
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-code"></i></div><h3>Multiple Script Support</h3><p>Compatible with a wide range of popular Lua scripts for various Roblox games.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Information table -->
+  <section class="section section-white">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-table-list"></i> DELTA EXECUTOR SPECIFICATIONS</span>
+      <h2>App details at a glance</h2>
+      <div class="table-wrapper">
+        <table class="info-table">
+          <thead>
+            <tr><th>Feature</th><th>Details</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="can">App Name</th><td>Delta Executor</th></tr>
+            <tr class="can"><td class="can">Category</th><td>Roblox Script Executor</th></tr>
+            <tr class="can"><td class="can">Platform</th><td>Android</th></tr>
+            <tr class="can"><td class="can">File Type</th><td>APK</th></tr>
+            <tr class="can"><td class="can">Supported Scripts</th><td>Lua Scripts</th></tr>
+            <tr class="can"><td class="can">Interface</th><td>User-Friendly</th></tr>
+            <tr class="can"><td class="can">Updates</th><td>Frequent</th></tr>
+            <tr class="can"><td class="can">Performance</th><td>Fast & Stable</th></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Installation steps -->
+  <section class="section section-light" id="installation">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-download"></i> INSTALLATION GUIDE</span>
+      <h2>How to download and install Delta Executor APK</h2>
+      <div class="steps-list">
+        <div class="step-item">1. Download latest APK from trusted source</div>
+        <div class="step-item">2. Enable "Unknown Sources" in Android settings</div>
+        <div class="step-item">3. Locate the APK file in device storage</div>
+        <div class="step-item">4. Tap to begin installation</div>
+        <div class="step-item">5. Open app & grant permissions</div>
+        <div class="step-item">6. Launch Roblox & start scripting</div>
+      </div>
+      <p class="lead-text">⚠️ Always download from reliable sources to avoid modified or harmful files. Keep your app updated for best performance.</p>
+    </div>
+  </section>
+
+  <!-- Benefits + performance tips -->
+  <section class="section section-white">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-chart-line"></i> BENEFITS & OPTIMIZATION</span>
+      <h2>Why users prefer Delta Executor</h2>
+      <div class="card-grid">
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-tachometer-alt"></i></div><h3>Performance</h3><p>Lightweight design consumes fewer device resources, reducing lag during gameplay.</p></div>
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-smile"></i></div><h3>Beginner Friendly</h3><p>Simple interface that doesn't require advanced technical knowledge.</p></div>
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-sync"></i></div><h3>Regular Compatibility</h3><p>Frequent updates ensure the executor works with new Roblox patches.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety considerations + SECOND LINK (mid content) -->
+  <section class="section section-light" id="safety">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-shield-alt"></i> SAFETY & BEST PRACTICES</span>
+      <h2>Important safety considerations</h2>
+      <div class="card-grid">
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-exclamation-triangle"></i></div><h3>Download Risks</h3><p>Only use trusted sources. Unofficial APK files may contain malware or spyware.</p></div>
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-user-secret"></i></div><h3>Account Safety</h3><p>Using executors may violate Roblox policies. Understand the risks before use.</p></div>
+        <div class="feature-card"><div class="card-icon"><i class="fas fa-shield-virus"></i></div><h3>Antivirus Protection</h3><p>Keep antivirus enabled on your Android device to detect suspicious files.</p></div>
+      </div>
+      <p class="lead-text">For more detailed safety guidelines and responsible usage tips: <strong>stay informed with community resources</strong> – always prioritize your device security and account protection.</p>
+    </div>
+  </section>
+
+  <!-- Popularity -->
+  <section class="section section-white">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-chart-line"></i> GROWING POPULARITY</span>
+      <h2>Why Delta Executor is trending among Roblox players</h2>
+      <p>The popularity of Delta Executor continues to grow due to its balance of simplicity and performance. Social media tutorials, gaming communities, and positive user reviews have contributed to its widespread adoption. Android users especially appreciate the mobile-friendly design that works efficiently without requiring powerful hardware.</p>
+    </div>
+  </section>
+
+  <!-- Conclusion -->
+  <section class="section section-light">
+    <div class="container">
+      <span class="eyebrow"><i class="fas fa-gavel"></i> FINAL VERDICT</span>
+      <h2>Use responsibly & stay safe</h2>
+      <p class="lead-text">Delta Executor offers a smooth and user-friendly experience for Roblox players interested in scripting on Android devices. Its fast execution, regular updates, and lightweight design make it a popular choice in the community.</p>
+      <p>Always prioritize safety: download from trusted sources, keep antivirus protection active, and understand the potential risks associated with third-party executors.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-delta">
+    <div class="container">
+      <h2>Download the <em>Delta Executor APK</em> safely</h2>
+      <p style="max-width: 580px; margin: 0 auto; opacity: 0.9;">Follow the installation guide and explore script execution on your Android device – but always stay informed about security best practices.</p>
+      <a href="https://delta-executors.com.mx/" target="_blank" rel="noopener" class="btn-primary"><i class="fab fa-android"></i> Learn more about delta executor</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo"><i class="fab fa-android"></i> Delta<span>Exec</span></div>
+      <p style="margin-top: 0.5rem; font-size: 0.85rem;">Independent guide to Delta Executor – features, installation, and safety information for Roblox Android users.</p>
+      <div class="social-links">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <a href="#">Delta Executor guide</a>
+      <a href="#">Installation steps</a>
+      <a href="#">Script compatibility</a>
+      <a href="#">Performance tips</a>
+    </div>
+    <div class="footer-col">
+      <h4>Safety</h4>
+      <a href="https://delta-executors.com.mx/" target="_blank">Official source (caution)</a>
+      <a href="#">Security best practices</a>
+      <a href="#">Malware protection</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Imprint</a>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 DeltaExec – Informational purposes only. Delta Executor is not affiliated with Roblox Corporation. Use at your own risk.
+  </div>
+</footer>
+</body>
+</html>
